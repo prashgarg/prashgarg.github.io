@@ -59,6 +59,7 @@ const grouped = order.map(s => ({ status: s, label: sectionTitles[s], items: pap
     .meta { color: #555; font-size: 0.92rem; }
     a { color: #103a8c; }
     .links a { margin-right: 0.7rem; }
+    #awards { scroll-margin-top: 1rem; }
     details { margin-top: 0.3rem; }
     summary { cursor: pointer; color: #103a8c; }
     details p { margin: 0.45rem 0 0.9rem; }
@@ -124,10 +125,15 @@ const grouped = order.map(s => ({ status: s, label: sectionTitles[s], items: pap
     </ul>
   </section>
 
-  <section>
-    <h2>Awards</h2>
+  <section id="awards">
+    <h2>Awards and Grants</h2>
     <ul>
-      {awards.map(a => <li>{a.title}, {a.org} <span class="meta">({a.period})</span></li>)}
+      {awards.map(a => (
+        <li>
+          <span class="meta">{a.period} — </span>{a.project ? <strong>{a.title}</strong> : a.title}{a.org && `, ${a.org}`}
+          {a.project && <div><em>{a.project}.</em> {a.detail}</div>}
+        </li>
+      ))}
     </ul>
   </section>
 

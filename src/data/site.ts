@@ -721,7 +721,19 @@ export const education: CvEntry[] = [
   { period: '2015', title: 'International Baccalaureate', org: 'GD Goenka World School, Gurgaon', detail: "Chairman's Award for the highest overall score in the school (43/45), 99th percentile globally." },
 ];
 
-export const awards: CvEntry[] = [
+export const awards: (CvEntry & { project?: string })[] = [
+  {
+    period: '2026',
+    title: 'STEG Small Research Grant (£22,500)',
+    project: 'Reskilling Pathways under Automation: A Tasks-Skills Network Approach in Zambian Manufacturing and Service Sector',
+    detail: 'Joint with Jasmin Baier and Tommaso Crosta.',
+  },
+  {
+    period: '2026',
+    title: 'STEG PhD Research Grant (£12,500)',
+    project: 'From Rights on Paper to Rights at Work: Union Information Barriers and Worker Voice in Zambia',
+    detail: 'Joint with Tommaso Crosta.',
+  },
   {
     period: '2026',
     title: 'Astera Essay Competition ($15,000 award)',
