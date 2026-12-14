@@ -460,7 +460,7 @@ export const talks: Talk[] = [
   { year: 2026, title: 'Generative AI and the Structure of Scientific Creativity', venue: 'Network Science & Economics', location: 'Luxembourg', date: '23–25 Oct 2026', url: 'https://nse-conference.github.io/' },
   { year: 2026, venue: 'Bocconi University, PE breakfast (internal)', location: 'Milan', date: '30 Sep 2026', url: 'https://economics.unibocconi.eu/' },
   { year: 2026, title: 'The Sacred and the Secular in Western Painting', venue: 'ASREC Europe 2026 Conference', location: 'Venice', date: '25–26 Sep 2026', url: 'https://www.asrec.org/' },
-  { year: 2026, title: 'The Sacred and the Secular in Western Painting', venue: 'MPWZ–CEPR Text-as-Data', location: 'Virtual', date: '17–18 Sep 2026', url: 'https://cepr.org/events/10th-monash-paris-warwick-zurich-cepr-text-data-workshop' },
+  { year: 2026, title: 'The Sacred and the Secular in Western Painting', venue: 'MPWZ–CEPR Text-as-Data', location: 'Virtual', date: '17–18 Sep 2026', url: 'https://cepr.org/events/12th-monash-paris-warwick-zurich-cepr-text-data-workshop' },
   { year: 2026, title: 'Panel: AI as a Scientific Instrument for Economics', venue: 'Oxford INET Meeting', location: 'Oxford', date: '11 Jun 2026', url: 'https://www.inet.ox.ac.uk/' },
   { year: 2026, title: 'What Should Economics Ask Next?', venue: 'MPWZ–CEPR Text-as-Data', location: 'Virtual', date: '13–14 Apr 2026', url: 'https://cepr.org' },
   { year: 2026, title: 'Causal Claims in Economics', venue: 'MIT FutureTech Seminar', location: 'Virtual', date: '12 Mar 2026', url: 'https://futuretech.mit.edu/' },
@@ -736,7 +736,7 @@ export const awards: (CvEntry & { project?: string })[] = [
   },
   {
     period: '2026',
-    title: 'Astera Essay Competition ($15,000 award)',
+    title: 'Astera Essay Competition ($15,000)',
     detail: 'For "Where Should Science Go Next?" Competition theme: Identifying Systemic Bottlenecks to Science.',
     url: 'https://docs.google.com/document/d/1ZqPEIUN1CvD6YiTCOz_INvn8TKYIXkI1IsL-yBLRsVA/edit?tab=t.0',
   },

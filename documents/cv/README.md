@@ -24,7 +24,3 @@ cp "$cv_build_dir/CV.pdf" public/cv.pdf
 Inspect every PDF page before publishing, and check for LaTeX overflow
 warnings. Then run the normal website build and verify its PDF download.
 The GitHub Pages workflow deploys the checked-in PDF; it does not compile TeX.
-
-The 17–18 September 2026 MPWZ presentation retains the author-supplied URL,
-which currently describes the 2025 workshop. Replace it in both the source
-and `src/data/site.ts` when the corrected event link is available.
