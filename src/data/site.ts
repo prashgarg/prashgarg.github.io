@@ -82,6 +82,8 @@ export interface Paper {
   figures?: PaperFigure[];
 }
 
+const netSciSci2025 = 'https://netscisci.github.io/2025/schedule';
+
 export const papers: Paper[] = [
   {
     slug: 'political-expression-academics',
@@ -293,7 +295,7 @@ export const papers: Paper[] = [
     links: [
       { label: 'Paper', url: 'https://arxiv.org/abs/2505.24801' },
     ],
-    award: { label: 'Best Student Paper, NetSciSci2025', url: 'https://netscisci.github.io/' },
+    award: { label: 'Best Student Paper, NetSciSci2025', url: netSciSci2025 },
     coverage: [
       // the old site labelled this "Clarivate" but the link is a
       // Research Professional News piece — use the real outlet name
@@ -455,15 +457,15 @@ export const talks: Talk[] = [
   { year: 2027, title: 'Global Automation Atlas', venue: 'STEG Annual Conference & Theme Workshops 2027', location: 'Manchester', date: '6–9 Jan 2027', url: 'https://cepr.org/events/steg-annual-conference-theme-workshops-2027' },
   // 2026
   { year: 2026, title: 'Global Automation Atlas', venue: 'Inaugural IZA@LISER Conference in Labour Economics', location: 'Luxembourg', date: '10–11 Dec 2026', url: 'https://www.liser.lu/events/IZAatLISER2026' },
-  { year: 2026, title: 'Title TBA', venue: 'Universitat de València Seminar', location: 'València', date: '4 Dec 2026', url: 'https://www.uv.es/uvweb/economic-analysis-department/en/department-economic-analysis-1285854461277.html' },
+  { year: 2026, title: 'The Ideologies and Goals of Schools', venue: 'Universitat de València Seminar', location: 'València', date: '4 Dec 2026', url: 'https://www.uv.es/uvweb/departamento-analisis-economico/es/noticias-del-departamento/the-ideologies-and-goals-of-schools-1285923327848/Novetat.html?id=1286516089581' },
   { year: 2026, venue: 'European University Institute', location: 'Florence', date: '11 Nov 2026', url: 'https://kmunger.github.io/ping.html' },
   { year: 2026, venue: 'Innovation Seminar (invited), Collège de France', location: 'Paris', date: '6 Nov 2026', url: 'https://www.parisschoolofeconomics.eu/evenements/brown-bag-economics-of-innovation-seminar/' },
   { year: 2026, title: 'Generative AI and the Structure of Scientific Creativity', venue: 'Network Science & Economics', location: 'Luxembourg', date: '23–25 Oct 2026', url: 'https://nse-conference.github.io/' },
   { year: 2026, venue: 'Bocconi University, PE breakfast (internal)', location: 'Milan', date: '30 Sep 2026', url: 'https://economics.unibocconi.eu/' },
-  { year: 2026, title: 'The Sacred and the Secular in Western Painting', venue: 'ASREC Europe 2026 Conference', location: 'Venice', date: '25–26 Sep 2026', url: 'https://www.asrec.org/' },
+  { year: 2026, title: 'The Sacred and the Secular in Western Painting', venue: 'ASREC Europe 2026 Conference', location: 'Venice', date: '25–26 Sep 2026', url: 'https://warwick.ac.uk/about/campus/venice/events/asrec-europe-2026/' },
   { year: 2026, title: 'The Sacred and the Secular in Western Painting', venue: 'MPWZ–CEPR Text-as-Data', location: 'Virtual', date: '17–18 Sep 2026', url: 'https://cepr.org/events/12th-monash-paris-warwick-zurich-cepr-text-data-workshop' },
   { year: 2026, title: 'Panel: AI as a Scientific Instrument for Economics', venue: 'Oxford INET Meeting', location: 'Oxford', date: '11 Jun 2026', url: 'https://www.inet.ox.ac.uk/' },
-  { year: 2026, title: 'What Should Economics Ask Next?', venue: 'MPWZ–CEPR Text-as-Data', location: 'Virtual', date: '13–14 Apr 2026', url: 'https://cepr.org' },
+  { year: 2026, title: 'What Should Economics Ask Next?', venue: 'MPWZ–CEPR Text-as-Data', location: 'Virtual', date: '13–14 Apr 2026', url: 'https://cepr.org/events/11th-monash-paris-warwick-zurich-cepr-text-data-workshop' },
   { year: 2026, title: 'Causal Claims in Economics', venue: 'MIT FutureTech Seminar', location: 'Virtual', date: '12 Mar 2026', url: 'https://futuretech.mit.edu/' },
   { year: 2026, title: 'AI-Generated Production Networks', venue: 'CMA Seminar', location: 'London', date: '20 Jan 2026', url: 'https://www.gov.uk/government/collections/microeconomics-unit-research' },
   { year: 2026, title: 'AI-Generated Production Networks', venue: 'U.S. International Trade Commission', location: 'Virtual', date: '15 Jan 2026', url: 'https://www.usitc.gov/research_and_analysis/office_economics.htm' },
@@ -480,42 +482,42 @@ export const talks: Talk[] = [
   { year: 2025, title: 'Cross-Border Enforcement and Product Innovation', venue: 'Imperial Economics Seminar', location: 'London', date: '9 Oct 2025', url: 'https://www.imperial.ac.uk/business-school/faculty-research/academic-areas/economics-public-policy/' },
   { year: 2025, title: 'Chatting About Innovation', venue: 'LSE POID/PRINZ Seminar', location: 'London', date: '30 Sep 2025', url: 'https://poid.lse.ac.uk/events/prinz-seminars.asp' },
   { year: 2025, title: 'Conspiratorial Thinking', venue: 'MPWZ–CEPR Text-as-Data', location: 'Virtual', date: '15–16 Sep 2025', url: 'https://cepr.org/events/10th-monash-paris-warwick-zurich-cepr-text-data-workshop' },
-  { year: 2025, title: 'Geography of Medical Knowledge', venue: 'LSE QueerConf', location: 'London', date: '15 Aug 2025', url: 'https://www.lsequeerconf.com/home' },
+  { year: 2025, title: 'Geography of Medical Knowledge', venue: 'LSE QueerConf', location: 'London', date: '15 Aug 2025' },
   { year: 2025, title: 'Retrieving and Generating Data using LLMs', venue: 'Public Governance Workshop, PSL', location: 'Virtual', date: '7 Jul 2025', url: 'https://acss-dig.psl.eu/fr/seminaires/public-governance' },
   { year: 2025, title: 'AI-Generated Production Networks', venue: 'RES Annual Conference', location: 'Birmingham', date: '1–2 Jul 2025', url: 'https://res.org.uk/event-listing/res-2025-annual-conference/' },
-  { year: 2025, title: 'Causal Claims in Economics', venue: 'Metascience 2025', location: 'London', date: '30 Jun 2025', url: 'https://metascience.info/' },
+  { year: 2025, title: 'Causal Claims in Economics', venue: 'Metascience 2025', location: 'London', date: '30 Jun 2025', url: 'https://metascience.info/programme-2025/' },
   { year: 2025, title: 'Cross-Border Enforcement and Product Innovation', venue: 'Imperial Economics Seminar', location: 'London', date: '19 Jun 2025', url: 'https://www.imperial.ac.uk/business-school/faculty-research/academic-areas/economics-public-policy/' },
   { year: 2025, title: 'Political Expression of Academics on Twitter', venue: 'Text as Data in Behavioural Economics', location: 'Potsdam', date: '10–11 Jun 2025', url: 'https://sites.google.com/view/text-as-data-workshop/home' },
-  { year: 2025, title: 'Causal Claims in Economics', venue: 'Networks in Science of Science', location: 'Maastricht', date: '2–6 Jun 2025', url: 'https://netscisci.github.io/papers' },
-  { year: 2025, title: 'Causal Claims in Economics', venue: 'EAYE Annual Meeting', location: 'London', date: '29–31 May 2025', url: 'https://www.eaye.info/eayeam/2025-edition' },
+  { year: 2025, title: 'Causal Claims in Economics', venue: 'Networks in Science of Science', location: 'Maastricht', date: '2 Jun 2025', url: netSciSci2025 },
+  { year: 2025, title: 'Causal Claims in Economics', venue: 'EAYE Annual Meeting', location: 'London', date: '29–31 May 2025', url: 'https://www.eaye.info/eayeam/past-editions/2025-edition' },
   { year: 2025, title: 'AI-Generated Production Networks · LLMs Workshop', venue: 'University of Groningen', location: 'Groningen', date: '27 May 2025', url: 'https://www.rug.nl/bachelors/economics-and-business-economics/?lang=en' },
   { year: 2025, title: 'Causal ML & Text-as-Data Roundtable', venue: 'AYEW', location: 'Virtual', date: '21 May 2025', url: 'https://www.monash.edu/business/impact-labs/soda-labs/our-events/applied-young-economists' },
   { year: 2025, title: 'Causal Claims in Economics', venue: 'ZBW Seminar', location: 'Hamburg', date: '20 May 2025', url: 'https://www.zbw.eu/en/' },
-  { year: 2025, title: 'Uneven Patterns of Cross-Border Media Coverage Following Natural Disasters', venue: 'LSE–IGC Environmental Populism Conference', location: 'London', date: '15–16 May 2025', url: 'https://www.lse-environment-week.com/env-pop-conf' },
+  { year: 2025, title: 'Uneven Patterns of Cross-Border Media Coverage Following Natural Disasters', venue: 'LSE–IGC Environmental Populism Conference', location: 'London', date: '15–16 May 2025', url: 'https://www.lse-environment-week.com/env-pop-conf-2025' },
   { year: 2025, title: 'Network Determinants of Cross-Border Media Coverage of Natural Disasters', venue: 'Economics of Media Bias Workshop', location: 'Frankfurt', date: '8–9 May 2025', url: 'https://mediabiasworkshop.org/event/8th-economics-of-media-bias-workshop/' },
   { year: 2025, title: 'Retrieving and Generating Data using LLMs in Python', venue: 'Workshop for Ukraine (charity)', location: 'Virtual', date: '8 May 2025', url: 'https://sites.google.com/view/dariia-mykhailyshyna/main/r-workshops-for-ukraine' },
   { year: 2025, title: 'Causal Claims in Economics', venue: 'MPWZ–CEPR Text-as-Data', location: 'Virtual', date: '28–29 Apr 2025', url: 'https://cepr.org/events/9th-monash-paris-warwick-zurich-cepr-text-data-workshop' },
-  { year: 2025, title: 'Network Determinants of Cross-Border Media Coverage of Natural Disasters', venue: 'AERE @ OSWEET', location: 'Virtual', date: '11 Apr 2025', url: 'https://www.aere.org/osweet-paper-sessions' },
-  { year: 2025, title: 'Causal Claims in Economics', venue: 'PolMeth Europe', location: 'London', date: '7–8 Apr 2025', url: 'https://polmeth.eu/' },
+  { year: 2025, title: 'Network Determinants of Cross-Border Media Coverage of Natural Disasters', venue: 'AERE @ OSWEET', location: 'Virtual', date: '11 Apr 2025', url: 'https://aere.org/aere---osweet-programs/' },
+  { year: 2025, title: 'Causal Claims in Economics', venue: 'PolMeth Europe', location: 'London', date: '7–8 Apr 2025', url: 'https://polmeth.eu/data/programs/program-2025.pdf' },
   { year: 2025, title: 'Causal Claims in Economics', venue: 'Text-as-Data (TaDa) Seminar', location: 'Virtual', date: '13 Mar 2025', url: 'https://sites.google.com/view/polsci-ml-initiative/talks' },
   { year: 2025, title: 'AI-Generated Production Networks', venue: 'OECD Trade Seminar', location: 'Virtual', date: '3 Mar 2025', url: 'https://www.oecd.org/en/about/directorates/trade-and-agriculture-directorate.html' },
   { year: 2025, title: 'AI-Generated Production Networks', venue: 'HM Treasury', location: 'London', date: 'Feb 2025', url: 'https://www.gov.uk/government/organisations/hm-treasury' },
-  { year: 2025, title: 'AI-Generated Production Networks', venue: 'STEG Annual Conference', location: 'Oxford', date: '8–11 Jan 2025', url: 'https://steg.cepr.org/news/steg-annual-conference-2025-university-oxford' },
+  { year: 2025, title: 'AI-Generated Production Networks', venue: 'STEG Annual Conference', location: 'Oxford', date: '8–11 Jan 2025', url: 'https://cepr.org/events/steg-annual-conference-theme-workshops-2025' },
 
   // 2024
   { year: 2024, title: 'AI-Generated Production Networks', venue: 'CEPR Paris Symposium', location: 'Paris', date: '12–18 Dec 2024', url: 'https://cepr.org/events/event-series/cepr-paris-symposium/cepr-paris-symposium-2024' },
   { year: 2024, title: 'AI-Generated Production Networks', venue: 'RES PhD Conference', location: 'Portsmouth', date: '4 Dec 2024', url: 'https://res.org.uk/event-listing/res-phd-conference-2024/' },
   { year: 2024, title: 'Causal Claims in Economics', venue: 'Leibniz Open Science Day', location: 'Berlin', date: '25 Nov 2024', url: 'https://www.zbw.eu/de/ueber-uns/veranstaltungen/leibniz-open-science-day' },
-  { year: 2024, title: 'AI-Generated Production Networks', venue: 'UniBZ Political Economy Workshop', location: 'Bruneck', date: '18–19 Nov 2024', url: 'https://wspoleco.events.unibz.it/' },
+  { year: 2024, title: 'AI-Generated Production Networks', venue: 'UniBZ Political Economy Workshop', location: 'Bruneck', date: '18–19 Nov 2024', url: 'https://www.unibz.it/assets/Events/Pdf/eco-faculty/PoliEco/Preliminary-Program-v4.pdf' },
   { year: 2024, title: 'AI-Generated Production Networks', venue: 'AYEW AI/Alternative Data Workshop', location: 'Virtual', date: '6 Nov 2024', url: 'https://x.com/ayew2021/status/1853727725166711047' },
-  { year: 2024, title: 'Causal Claims in Economics', venue: 'Causal Data Science Meeting', location: 'Virtual', date: '5–6 Nov 2024', url: 'https://www.causalscience.org/' },
+  { year: 2024, title: 'Causal Claims in Economics', venue: 'Causal Data Science Meeting', location: 'Virtual', date: '5–6 Nov 2024', url: 'https://www.causalscience.org/archive-2024' },
   { year: 2024, title: 'AI-Generated Production Networks', venue: 'Cambridge Janeway Networks Workshop', location: 'Cambridge', date: '25 Oct 2024', url: 'https://www.janeway.econ.cam.ac.uk/event/networks-workshop-prashant-garg-imperial-college-business-school' },
-  { year: 2024, title: 'AI-Generated Production Networks', venue: '3rd KIEL–CEPR Conference on Geoeconomics', location: 'Berlin', date: '17–18 Oct 2024', url: 'https://hub.cepr.org/event/4275' },
+  { year: 2024, title: 'AI-Generated Production Networks', venue: '3rd KIEL–CEPR Conference on Geoeconomics', location: 'Berlin', date: '17–18 Oct 2024', url: 'https://cepr.org/events/event-series/kiel-cepr-conference-geoeconomics/3rd-kiel-cepr-conference-geoeconomics' },
   { year: 2024, title: 'Causal Claims in Economics', venue: 'Imperial Internal Seminar', location: 'London', date: '10 Oct 2024', url: 'https://www.imperial.ac.uk/business-school/faculty-research/academic-areas/economics-public-policy/' },
-  { year: 2024, title: 'Politicized Scientists', venue: 'Advances with Field Experiments (AFE)', location: 'London', date: '5–6 Sep 2024', url: 'https://socialsciences.uchicago.edu/advances-field-experiments-conference-2024' },
+  { year: 2024, title: 'Politicized Scientists', venue: 'Advances with Field Experiments (AFE)', location: 'London', date: '5–6 Sep 2024', url: 'https://socialsciences.uchicago.edu/sites/default/files/2024-09/AFE%20Program%202024_Final%20%281%29.pdf' },
   { year: 2024, title: 'AI-Generated Production Networks', venue: 'EUR–CEPR Trade, Geography and IO Workshop', location: 'Amsterdam', date: '25 Aug 2024' },
   { year: 2024, title: 'Who Influences Whom About What?', venue: '7th CESifo Doctoral Workshop on Economics of Digitization', location: 'Munich', date: '13–14 Jun 2024', url: 'https://www.cesifo.org/en/event/2024-06-13/7th-doctoral-workshop-economics-digitization' },
-  { year: 2024, title: 'Politicized Scientists', venue: 'QPE Early Career Workshop', location: 'London', date: '16–17 May 2024', url: 'https://sites.google.com/view/kingsqpe/qpe-early-career-workshop' },
+  { year: 2024, title: 'Politicized Scientists', venue: 'QPE Early Career Workshop', location: 'London', date: '16–17 May 2024' },
   { year: 2024, title: 'Shocking Views on Climate Action', venue: 'Workshop on Political Economy of Environmental Policy', location: 'Stockholm', date: '19 Apr 2024', url: 'https://www.hhs.se/en/about-us/calendar/site-external-events/2024/freece-workshop-2024/' },
   { year: 2024, title: 'Who Influences Whom About What?', venue: 'RES Annual Conference', location: 'Belfast', date: '25–27 Mar 2024', url: 'https://res.org.uk/event-listing/res-2024-annual-conference/' },
   { year: 2024, title: 'Who Influences Whom About What?', venue: 'PhD Workshop in Networks and Political Economy', location: 'Paris', date: '24–25 Jan 2024', url: 'https://ysi.ineteconomics.org/event/phd-workshop-on-networks-and-political-economy-paris-1-pantheon-sorbonne/' },
@@ -523,11 +525,11 @@ export const talks: Talk[] = [
   // 2023
   { year: 2023, title: 'Who Influences Whom About What?', venue: '2nd Digital Economy Network', location: 'Cambridge', date: '24 Nov 2023', url: 'https://www.bennettinstitute.cam.ac.uk/events/digecon-workshop/' },
   { year: 2023, title: 'Who Influences Whom About What?', venue: 'AYEW AI/Text-as-Data Workshop', location: 'Virtual', date: '1 Nov 2023', url: 'https://bsky.app/profile/ayew.bsky.social/post/3kczysthmod2v' },
-  { year: 2023, title: 'Who Influences Whom About What?', venue: '6th MWZ Text-as-Data Workshop', location: 'Virtual', date: '18–19 Sep 2023' },
+  { year: 2023, title: 'Who Influences Whom About What?', venue: '6th MWZ Text-as-Data Workshop', location: 'Virtual', date: '18–19 Sep 2023', url: 'https://docs.google.com/spreadsheets/d/1NFWEg5OaafTeto8-ynhKSVRnRLw4lACd3q9lCRnRgQw/edit' },
   { year: 2023, title: 'Who Influences Whom About What?', venue: 'XII IBEO Workshop in Complexity Economics', location: 'Corte, Corsica', date: '21–23 Jun 2023', url: 'https://crenoslef.wixsite.com/ibeo/corte-program-1' },
   { year: 2023, title: 'Who Influences Whom About What?', venue: '5th QMUL Economics and Finance Workshop', location: 'London', date: '25 May 2023', url: 'https://www.qmul.ac.uk/sef/events/conferences/items/call-for-papers---5th-qmul-economics-and-finance-workshop-for-phd--post-doctoral-students.html' },
   { year: 2023, title: 'Who Influences Whom About What?', venue: 'RES Easter Training School', location: 'Bristol', date: '27–29 Mar 2023', url: 'https://res.org.uk/events/easter-training-school/' },
-  { year: 2023, title: 'Who Influences Whom About What?', venue: 'Warwick PhD Conference', location: 'Warwick', date: '13 Jan 2023', url: 'https://warwick.ac.uk/fac/soc/economics/events/2022/6/economics_phd_conference/' },
+  { year: 2023, title: 'Who Influences Whom About What?', venue: 'Warwick PhD Conference', location: 'Warwick', date: '13 Jan 2023' },
 ];
 
 /**
@@ -741,7 +743,7 @@ export const awards: (CvEntry & { project?: string })[] = [
     detail: 'For "Where Should Science Go Next?" Competition theme: Identifying Systemic Bottlenecks to Science.',
     url: 'https://docs.google.com/document/d/1ZqPEIUN1CvD6YiTCOz_INvn8TKYIXkI1IsL-yBLRsVA/edit?tab=t.0',
   },
-  { period: '2025', title: 'Best Student Paper', org: 'NetSciSci2025', detail: 'For "Simple Contagion Drives Population-Scale Platform Migration".', url: 'https://netscisci.github.io/' },
+  { period: '2025', title: 'Best Student Paper', org: 'NetSciSci2025', detail: 'For "Simple Contagion Drives Population-Scale Platform Migration".', url: netSciSci2025 },
   { period: '2018', title: 'Helen Robinson Memorial Prize', org: 'Cardiff University', detail: 'Highest score in microeconomic theory.' },
 ];
 
